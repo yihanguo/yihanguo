@@ -6,7 +6,9 @@
 
 I'm **Yihan (Andy) Guo**, a Master of Data Science student at **Rice University**, with a background in honors mathematics and data science from the **University of Michigan**.
 
-I work at the intersection of statistical learning and applied AI: bringing domain knowledge into models, connecting people with useful information, and understanding how agents make decisions together. My experience spans recommendation systems at **Ancestry**, LLM-informed Bayesian modeling with **Meng Li and Caleb Skinner**, and multi-agent research with **Hanjie Chen**.
+I work at the intersection of statistical learning and applied AI: bringing domain knowledge into models, connecting people with useful information, and understanding how agents make decisions together. My applied experience includes recommendation systems at **Ancestry**.
+
+At Rice, I research **LLM-informed Bayesian modeling under [Professor Meng Li](https://meng.rice.edu/)**, in collaboration with **Caleb Skinner**, and **interpretable multi-agent coordination under [Professor Hanjie Chen](https://hanjiechen.github.io/)**.
 
 [LinkedIn](https://www.linkedin.com/in/yihanguo2003/) · [Email](mailto:yg108@rice.edu) · [Research paper](https://arxiv.org/abs/2605.23102)
 
@@ -36,7 +38,7 @@ A team-built agentic review analysis system that maps customer feedback to produ
 
 **LLM-informed Bayesian feature selection that adapts to imperfect guidance.**
 
-Joint work with **Caleb Skinner and Meng Li**. We integrate LLM-derived feature weights into Spike-and-Slab and Spike-and-Slab Lasso priors. Hierarchical hyperpriors let the model discount uninformative weights; the repository includes MCMC and MAP implementations, simulations, and an acute kidney injury application.
+Research advised by **[Professor Meng Li](https://meng.rice.edu/)**, in collaboration with **Caleb Skinner**. We integrate LLM-derived feature weights into Spike-and-Slab and Spike-and-Slab Lasso priors. Hierarchical hyperpriors let the model discount uninformative weights; the repository includes MCMC and MAP implementations, simulations, and an acute kidney injury application.
 
 `Bayesian inference` `Variable selection` `R / C / Python` `Robustness`
 
@@ -48,7 +50,7 @@ Joint work with **Caleb Skinner and Meng Li**. We integrate LLM-derived feature 
 
 **Studying how agents turn shared evidence into collective decisions.**
 
-An instrumented eight-player Werewolf testbed built on Werewolf Arena. Controlled evidence and disclosure policies make it possible to examine information sharing, evidence coverage, and echo or anchoring behavior through interaction logs and information-theoretic diagnostics.
+Research advised by **[Professor Hanjie Chen](https://hanjiechen.github.io/)**. An instrumented eight-player Werewolf testbed built on Werewolf Arena. Controlled evidence and disclosure policies make it possible to examine information sharing, evidence coverage, and echo or anchoring behavior through interaction logs and information-theoretic diagnostics.
 
 `Python` `Multi-agent evaluation` `Communication policies` `Information theory`
 
