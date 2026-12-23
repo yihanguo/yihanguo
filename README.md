@@ -26,7 +26,7 @@ At Rice, I research **LLM-informed Bayesian modeling under [Professor Meng Li](h
 
 **Turning customer voices into structured product insights.**
 
-A team-built agentic review analysis system that maps customer feedback to product features and sentiment. Master, classification, and validation agents coordinate an adaptive feature catalog and check whether the extracted results cover the review evidence.
+A team-built agentic review analysis system that maps customer feedback to product features and sentiment. Master, classification, and validation agents coordinate an adaptive feature catalog and check whether the extracted results cover the review evidence. The most recent results will be open-sourced soon.
 
 `Python` `LLM agents` `Sentiment analysis` `Iterative validation`
 
@@ -50,7 +50,7 @@ Research advised by **[Professor Meng Li](https://meng.rice.edu/)**, in collabor
 
 **Studying how agents turn shared evidence into collective decisions.**
 
-Research advised by **[Professor Hanjie Chen](https://hanjiechen.github.io/)**. An instrumented eight-player Werewolf testbed built on Werewolf Arena. Controlled evidence and disclosure policies make it possible to examine information sharing, evidence coverage, and echo or anchoring behavior through interaction logs and information-theoretic diagnostics.
+Research advised by **[Professor Hanjie Chen](https://hanjiechen.github.io/)**. An instrumented eight-player Werewolf testbed built on Werewolf Arena. Controlled evidence and disclosure policies make it possible to examine information sharing, evidence coverage, and echo or anchoring behavior through interaction logs and information-theoretic diagnostics. The most recent results will be open-sourced soon.
 
 `Python` `Multi-agent evaluation` `Communication policies` `Information theory`
 
